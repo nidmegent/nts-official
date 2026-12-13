@@ -4,7 +4,7 @@ import { getAuth } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-aut
 import { getFirestore } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyA20FgMkmFKjxXb3LVhX3atdAti1HgVi0",
+  apiKey: "AIzaSyA20FgMkmFKjxXb3LVh3X3atdAti1HgVi0",
   authDomain: "nts-official-9f77b.firebaseapp.com",
   projectId: "nts-official-9f77b",
   storageBucket: "nts-official-9f77b.firebasestorage.app",
