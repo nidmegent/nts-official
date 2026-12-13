@@ -40,3 +40,39 @@ a{color:inherit;text-decoration:none}.site-header{height:76px;border-bottom:1px 
 body.modal-open{overflow:hidden}
 @keyframes newsModalIn{from{opacity:0;transform:translateY(12px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
 @media(max-width:600px){.news-modal{padding:12px}.news-modal-dialog{padding:32px 22px 26px;max-height:86vh}.news-item-button{gap:10px}.news-summary-preview{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}}
+/* =====================================
+   NTS BRAND IMAGE
+===================================== */
+
+/* ヘッダーロゴ */
+.brand-image {
+    display: block;
+    width: 150px;
+    height: 48px;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: left center;
+}
+
+/* フッターロゴ */
+.footer-brand-image {
+    display: block;
+    width: 180px;
+    height: 60px;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: left center;
+}
+
+/* スマートフォン */
+@media (max-width: 600px) {
+    .brand-image {
+        width: 125px;
+        height: 42px;
+    }
+
+    .footer-brand-image {
+        width: 155px;
+        height: 52px;
+    }
+}
